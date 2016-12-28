@@ -1,0 +1,1 @@
+Copyright Aqq Consulting Enterprise
